@@ -26,6 +26,9 @@ Users can view pizza details, check availability, and interact with the menu.
 
 ---
 
+### 📝 Note  
+This project is part of the **React Course by Jonas Schmedtmann**.
+
 ## 🖼️ Screenshots
 
 ### Home Page
